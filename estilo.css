@@ -1,0 +1,29 @@
+nav {
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    background-color: rgb(14, 190, 235);
+    padding: 10px 14px;
+    border: 1px solid #000;
+}
+
+.active {
+    background-color: rgb(11, 223, 177);
+    color: white;
+}
+
+a:hover {
+    background-color: rgb(91, 203, 255);
+}
